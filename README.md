@@ -45,7 +45,7 @@
 | 📇 **Gitory** | 커밋과 PR을 경험 카드와 자소서로 잇는 서비스 (FE 리드) |
 | 🔧 **Reqover** | 2026 오픈소스 개발자대회 동상, Spring 요청 추적 오픈소스 |
 
-<sub>[Antony Studio](#antony-studio) · [백신알리미+](#dodal) · [Gitory](#gitory) · [Reqover](#reqover) · [TUG GUARD](#tugguard) · [Members Clinic](#members) · [GROOVE](#groove) · [크누타운 · LAN Kit](#knu-town) · [금융 AI](#kb) · [Medirole](#medirole)</sub>
+<sub>[Antony Studio](#antony-studio) · [백신알리미+](#dodal) · [Gitory](#gitory) · [Reqover](#reqover) · [TUG GUARD](#tugguard) · [Members Clinic](#members) · [GROOVE](#groove) · [크누타운 · LAN Kit](#knu-town) · [금융 AI](#kb) · [Medirole](#medirole) · [EasySeqRun](#easyseqrun)</sub>
 
 ---
 
@@ -466,6 +466,25 @@ GitHub 커밋과 PR을 **근거가 연결된 경험 카드**로 바꾸고, 공�
 - [교내망 실험과 부하 측정](https://github.com/TaeHuiKKIM/knu-town-community/blob/main/docs/network-research.md) · [키트 검증 기록](https://github.com/TaeHuiKKIM/campus-lan-kit/blob/main/docs/verification.md)
 
 </details>
+
+---
+
+<a id="easyseqrun"></a>
+
+## 13. 🖥️ EasySeqRun — 리눅스 명령어 실습 도구
+
+<sub>시스템 프로그래밍 팀 프로젝트 · C11 · ncursesw · Ubuntu</sub>
+
+명령어 이름을 몰라도 **한글로 할 일을 찾고, 마우스로 옵션을 골라 실행**할 수 있는 터미널 프로그램입니다. 실행 뒤에는 파일의 내용이 파이프를 거쳐 결과가 되기까지의 흐름을 그림으로 보여 줍니다.
+
+<p align="center">
+  <img src="assets/portfolio/easyseqrun-pipeline.jpg" alt="EasySeqRun에서 cat의 출력이 파이프를 거쳐 wc로 전달되어 6줄이 표시되는 실제 실행 화면" width="760"/>
+</p>
+
+- **한글 검색과 실행 전 확인:** 초성이나 일부 글자로 후보를 찾고, 파일을 바꾸는 명령은 실행 전 대상을 확인합니다.
+- **프로세스와 파이프 시각화:** `fork`와 `execvp`로 명령을 실행하고 `pipe`와 `dup2`로 입출력을 연결합니다. 실행 기록에서 자식 프로세스의 PID와 종료 상태를 확인할 수 있습니다.
+
+[GitHub 저장소](https://github.com/TaeHuiKKIM/EasySeqRun) · [시연 영상 · 2분 21초](https://youtu.be/nyVtx0SGIuE)
 
 ---
 
