@@ -43,7 +43,7 @@
 | 🐜 **Antony Studio** | 토스 주식 투자 게임 「개미 투자자 키우기」 1인 개발, 출시, 운영 |
 | 💉 **백신알리미+** | 부모님 예방접종을 가족과 보건소가 함께 챙기는 GovTech 우수상 수상 서비스 (CTO) |
 | 📇 **Gitory** | 커밋과 PR을 경험 카드와 자소서로 잇는 서비스 (FE 리드) |
-| 🔧 **Reqover** | 2026 오픈소스 개발자대회 동상, Spring 요청 추적 오픈소스 |
+| 🔧 **Reqover** | 2026 오픈소스 개발자대회 동상(에스코어), Spring 요청 추적 오픈소스 |
 
 <sub>[Antony Studio](#antony-studio) · [백신알리미+](#dodal) · [Gitory](#gitory) · [Reqover](#reqover) · [TUG GUARD](#tugguard) · [Members Clinic](#members) · [GROOVE](#groove) · [크누타운 · LAN Kit](#knu-town) · [금융 AI](#kb) · [Medirole](#medirole) · [EasySeqRun](#easyseqrun) · [Persona](#persona)</sub>
 
@@ -177,7 +177,7 @@ GitHub 커밋과 PR을 **근거가 연결된 경험 카드**로 바꾸고, 공�
 
 <a id="reqover"></a>
 
-## 3. 🔧 Reqover — 2026 오픈소스 개발자대회 동상
+## 3. 🔧 Reqover — 2026 오픈소스 개발자대회 동상(에스코어)
 
 <sub>Spring 요청별 실행 관계 분석 · 2인 오픈소스 팀 · 핵심 MVP 설계와 구현</sub>
 
@@ -544,7 +544,7 @@ GitHub 커밋과 PR을 **근거가 연결된 경험 카드**로 바꾸고, 공�
 </p>
 
 - 🏅 **2026 GovTech 우수상** — 백신알리미+ · 팀 도달(DODAL)
-- 🥉 **2026 오픈소스 개발자대회 동상(후원기업상)** — Reqover<br/><sub>과학기술정보통신부 주최, 정보통신산업진흥원 주관</sub>
+- 🥉 **2026 오픈소스 개발자대회 동상(에스코어)** — Reqover<br/><sub>과학기술정보통신부 주최, 정보통신산업진흥원 주관</sub>
 - 🏆 **2026 Physical AI 경진대회 최우수상** — AWS DeepRacer<br/><sub>경북대 × 전남대</sub>
 - 🏆 **2026 CODE-MEDI 의료 AI, SW 융합 해커톤 최우수상** — Medirole<br/><sub>대한민국의학한림원</sub>
 - 🏅 **2026 카카오테크캠퍼스 아이디어톤 우수상**
