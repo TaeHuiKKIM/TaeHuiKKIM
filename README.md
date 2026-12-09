@@ -45,7 +45,7 @@
 | 📇 **Gitory** | 커밋과 PR을 경험 카드와 자소서로 잇는 서비스 (FE 리드) |
 | 🔧 **Reqover** | 2026 오픈소스 개발자대회 동상, Spring 요청 추적 오픈소스 |
 
-<sub>[Antony Studio](#antony-studio) · [백신알리미+](#dodal) · [Gitory](#gitory) · [Reqover](#reqover) · [TUG GUARD](#tugguard) · [Members Clinic](#members) · [GROOVE](#groove) · [크누타운 · LAN Kit](#knu-town) · [금융 AI](#kb) · [Medirole](#medirole) · [EasySeqRun](#easyseqrun)</sub>
+<sub>[Antony Studio](#antony-studio) · [백신알리미+](#dodal) · [Gitory](#gitory) · [Reqover](#reqover) · [TUG GUARD](#tugguard) · [Members Clinic](#members) · [GROOVE](#groove) · [크누타운 · LAN Kit](#knu-town) · [금융 AI](#kb) · [Medirole](#medirole) · [EasySeqRun](#easyseqrun) · [Persona](#persona)</sub>
 
 ---
 
@@ -485,6 +485,25 @@ GitHub 커밋과 PR을 **근거가 연결된 경험 카드**로 바꾸고, 공�
 - **프로세스와 파이프 시각화:** `fork`와 `execvp`로 명령을 실행하고 `pipe`와 `dup2`로 입출력을 연결합니다. 실행 기록에서 자식 프로세스의 PID와 종료 상태를 확인할 수 있습니다.
 
 [GitHub 저장소](https://github.com/TaeHuiKKIM/EasySeqRun) · [시연 영상 · 2분 21초](https://youtu.be/nyVtx0SGIuE)
+
+---
+
+<a id="persona"></a>
+
+## 14. Persona — 데카트론코리아 쇼핑몰 UX 점검
+
+<p align="center">
+  <img src="assets/portfolio/persona-decathlon-project-cover.png" alt="경북대학교와 데카트론코리아의 쇼핑몰 UX 점검 AI 에이전트 산학협력 발표 표지" width="390"/>
+  <img src="assets/portfolio/persona-dashboard-decathlon.png" alt="Persona 대시보드의 데카트론 러닝화 탐색 경로 비교 화면" width="360"/>
+</p>
+
+경북대학교 × 데카트론코리아 산학협력에서 **쇼핑몰의 모바일 UX 개선 과제 발굴에 기여했습니다.** AI 페르소나로 구매 경로를 점검하는 도구를 개발하고, 실제 쇼핑몰에서 상담 위젯이 가격 필터 적용 버튼을 가리는 문제를 재현해 위젯 위치 조정과 재검증 방법을 제안했습니다.
+
+- 모바일 과업의 한글 검색과 터치 조작을 개선하고, 화면 캡처와 클릭·이동 기록에서 개선 카드를 만들 수 있도록 대시보드를 개발했습니다.
+- 에이전트의 화면 요소 추출과 기억 중요도 산정을 코드로 처리해 합성 상점 실험에서 **실행당 추정 API 비용을 55.3% 줄였습니다**.
+- 사람과 AI의 탐색 경로, UX 문제 탐지 결과와 비용 비교를 팀 기술백서와 발표자료에 정리했습니다.
+
+**기술** `React` `TypeScript` `Python` `Playwright`
 
 ---
 
